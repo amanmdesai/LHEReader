@@ -46,12 +46,18 @@ where input and output refer to the path of the input and output files respectiv
 
 The `EventLoop/` directory contains an example ROOT C++ macro (`EventLoop.cpp`) demonstrating how to read the ROOT TTree produced by `LHEReader.py` and apply event selection to produce histograms and plots.
 
+From inside `EventLoop/`, convert an LHE file and run the macro on it:
+
 ```code
+python ../LHEReader.py --input input.lhe --output output.root
 root -l -q EventLoop.cpp
 ```
 
+To analyse other files, edit the `processSample` calls at the end of `EventLoop.cpp`.
+
 ## Citation
 
+```bibtex
 @article{Desai:2026lst,
     author = "Desai, Aman",
     title = "{LHEREADER: simplified conversion from Les Houches event files to ROOT format}",
@@ -65,5 +71,7 @@ root -l -q EventLoop.cpp
     pages = "231501",
     year = "2026"
 }
+```
+
 References: 
 1. http://arxiv.org/abs/hep-ph/0609017

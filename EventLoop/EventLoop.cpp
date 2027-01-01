@@ -457,6 +457,10 @@ void EventLoop(){
                   << " and " << plotDir << "/*.pdf\n";
     };
 
-    processSample("samples/ma5_zh.root", "plots/reco", "output_histos_reco.root");
-    processSample("samples/parton_zh.root", "plots/parton", "output_histos_parton.root");
+    // processSample(input ROOT file, plot directory, output histogram file)
+    processSample("output.root", "plots/parton", "output_histos.root");
+
+    // Further samples can be added, e.g.
+    // processSample("samples/ma5_zh.root", "plots/reco", "output_histos_reco.root");
+    // processSample("samples/parton_zh.root", "plots/parton", "output_histos_parton.root");
 }
